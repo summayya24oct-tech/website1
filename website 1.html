@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website part 1</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .topnav {
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        .topnav a {
+            float: left;
+            float: deeppink;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+
+        .topnav a:hover {
+            background-color: blueviolet;
+            color: deepskyblue;
+        }
+
+        .topnav a.active {
+            background-color: yellowgreen;
+            color: darkcyan;
+        }
+
+        h1 {
+            text-align: center;
+            color: green;
+            font-weight: bolder;
+        }
+
+        p {
+            text-align: center;
+            color: red;
+            font-size: 20px;
+            font-weight: bolder;
+        }
+
+        .column {
+            float: left;
+            width: 30%;
+            height: 30%;
+        }
+
+        .section-dark {
+            text-align: center;
+            background-color: #282e34;
+            color: #ddd;
+            padding: 50px 80px;
+        }
+
+        .pimg3 {
+            background-image: url('image1.jpg');
+            min-height: 400px;
+        }
+
+
+        .ptext {
+            position: absolute;
+            width: 100%;
+            text-align: center;
+            color: #000;
+            font-size: 27;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="topnav">
+        <a class="active" href="index.html">home</a>
+        <a href="about.html">about</a>
+        <a href="contact.html">contact me</a>
+        <a href="gallery.html">gallery</a>
+    </div>
+    <section>
+        <img class="mySlides" src="berlin no.1.jpeg" style="height:500px; width:1340px;">
+        <img class="mySlides" src="image1.jpg" style="height:500px; width:1340px;">
+        <img class="mySlides" src="image2.jpg" style="height:500px; width:1340px;">
+    </section>
+    <br>
+    <span style="font-size:40px;">
+        <center>welcome all to this website</center>
+    </span><br>
+
+    <section class="section-dark">
+        <h2>food</h2>
+        <p>
+            food is any subtance consumed to provide mutritional support for an organism.
+            food is usally of plant, animal or fungal origin and contains essential mutrients,
+            such as carbonhydrates, fats protein, vitamins, or minerals.
+        </p>
+    </section>
+    <div class="pimg3">
+        <div class="ptext">
+            <span>
+                food is any subtance consumed to provide mutritional support for an organism.
+            </span>
+            <br><br><br>
+        </div>
+    </div>
+    <p>pizza</p>
+    <p><img src="pizza.jpeg" style="width:170px;height:170px;margin-left:15px; float:right;">
+        (italian: ['pittsal], neapotian: ['pittsal]) is a savory dish of italian origin
+        consisting of a usually round, flattened base of leavened wheat-based dough topped with tomatoes,
+
+        cheese, and often various other ingredients (such as anchovies, mushrooms, onions,
+
+        olives, pineapple, meat, etc.), which is then baked at a high temperature, traditionally in a wood-fired oven.
+
+        [1] A small pizza is sometimes called a pizzetta. A person who makes pizza is known as a pizzaiolo.
+    </p>
+    <hr>
+    <br><br><br>
+    <!-------footer------->
+    <section class=" section-dark">
+        all @copy right reserved by codingal
+    </section>
+    <script>
+        var myindex = 0;
+        carousel();
+
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides")
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            myindex++;
+            if (myindex > x.length) { myindex = 1 }
+            x[myindex - 1].style.display = "block";
+            setTimeout(carousel, 3000);
+        }
+    </script>
+
+</body>
+
+</html>
